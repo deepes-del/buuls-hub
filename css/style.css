@@ -476,7 +476,8 @@ p {
 
 .hero-wrapper {
   display: grid;
-  grid-template-columns: 1fr minmax(600px, 800px) 1fr;
+  grid-template-columns: 350px 1fr 400px;
+  gap: var(--spacing-lg);
   align-items: center;
   position: relative;
   z-index: 1;
@@ -485,36 +486,37 @@ p {
 
 .left-column {
   display: flex;
-  justify-content: flex-end;
-  padding-right: var(--spacing-lg);
+  flex-direction: column;
+  justify-content: flex-start;
 }
 
 .right-column {
   display: flex;
-  justify-content: flex-start;
-  padding-left: var(--spacing-lg);
+  justify-content: center;
+  align-items: center;
 }
 
 .hero h1 {
   color: var(--color-bg-white);
-  font-size: clamp(32px, 5vw, 56px);
+  font-size: clamp(32px, 4vw, 48px);
   margin-bottom: var(--spacing-md);
   animation: fadeInUp 0.8s ease;
+  line-height: 1.2;
 }
 
 .hero .tagline {
-  font-size: var(--font-size-xl);
+  font-size: var(--font-size-lg);
   color: var(--color-accent);
   margin-bottom: var(--spacing-sm);
-  font-weight: 500;
+  font-weight: 600;
   animation: fadeInUp 0.8s ease 0.2s both;
 }
 
 .hero .subtitle {
-  font-size: var(--font-size-lg);
+  font-size: var(--font-size-md);
   margin-bottom: var(--spacing-xl);
   color: rgba(255, 255, 255, 0.9);
-  max-width: 800px;
+  max-width: 600px;
   margin-left: auto;
   margin-right: auto;
   animation: fadeInUp 0.8s ease 0.4s both;
@@ -526,6 +528,78 @@ p {
   justify-content: center;
   flex-wrap: wrap;
   animation: fadeInUp 0.8s ease 0.6s both;
+  margin-top: var(--spacing-lg);
+}
+
+/* Floating Features Bar */
+.hero-features-bar {
+  position: absolute;
+  bottom: -30px;
+  right: 0;
+  background: var(--color-bg-white);
+  border: 1px solid var(--color-accent);
+  border-radius: var(--radius-md);
+  display: flex;
+  padding: var(--spacing-sm) var(--spacing-lg);
+  gap: var(--spacing-xl);
+  z-index: 10;
+  box-shadow: var(--shadow-lg);
+}
+
+[data-theme="dark"] .hero-features-bar {
+  background: #0f172a;
+}
+
+.hf-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-text-dark);
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.hf-item svg {
+  stroke: var(--color-accent);
+}
+
+/* Popular Learning Modules */
+.learning-modules-panel {
+  border: 1px solid var(--color-accent);
+  border-radius: 12px;
+  background: #0b1120;
+  padding: 20px;
+  width: 100%;
+}
+.lm-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--color-accent);
+  font-weight: 600;
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+.lm-btn-free {
+  width: 100%;
+  background-color: var(--color-accent);
+  color: #000;
+  font-weight: 700;
+  border-radius: 8px;
+  padding: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 15px;
+  border: none;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+.lm-btn-free:hover {
+  opacity: 0.9;
 }
 
 /* ============================================
