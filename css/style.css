@@ -1907,3 +1907,651 @@ p {
         padding: 12px;
     }
 }
+
+/* ============================================
+   COURSE VIDEO ₹999 CTA BUTTON
+   ============================================ */
+.btn-course-999 {
+    margin-top: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    width: 100%;
+    padding: 13px 16px;
+    background: linear-gradient(135deg, #F4D03F 0%, #D4AF37 55%, #B8902A 100%);
+    color: #050d1a !important;
+    border: 1.5px solid rgba(255, 240, 170, 0.75);
+    border-radius: 12px;
+    text-decoration: none;
+    box-shadow: 0 6px 22px rgba(212, 175, 55, 0.42);
+    transition: transform 0.28s ease, box-shadow 0.28s ease, filter 0.28s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-course-999::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 60%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+    transition: left 0.6s ease;
+}
+
+.btn-course-999:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(212, 175, 55, 0.6);
+    filter: brightness(1.04);
+    color: #050d1a !important;
+}
+
+.btn-course-999:hover::before {
+    left: 140%;
+}
+
+.btn-course-999-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-align: left;
+    min-width: 0;
+}
+
+.btn-course-999-icon {
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    background: rgba(5, 13, 26, 0.14);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.btn-course-999-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.btn-course-999-title {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+    color: #050d1a;
+}
+
+.btn-course-999-sub {
+    font-size: 10.5px;
+    font-weight: 600;
+    color: rgba(5, 13, 26, 0.78);
+    margin-top: 2px;
+}
+
+.btn-course-999-price {
+    background: #050d1a;
+    color: #F4D03F;
+    font-size: 12.5px;
+    font-weight: 900;
+    padding: 6px 10px;
+    border-radius: 8px;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+    flex-shrink: 0;
+    box-shadow: 0 2px 8px rgba(5, 13, 26, 0.25);
+}
+
+/* ============================================
+   ALGO TRADING BOT MARKETING SECTION
+   ============================================ */
+.algo-bot-section {
+    position: relative;
+    padding: 84px 0;
+    background: linear-gradient(160deg, #040914 0%, #091529 52%, #061812 100%);
+    color: #F8FAFC;
+    overflow: hidden;
+}
+
+.algo-bot-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(ellipse 55% 45% at 15% 20%, rgba(212, 175, 55, 0.12) 0%, transparent 70%),
+        radial-gradient(ellipse 50% 50% at 85% 30%, rgba(16, 185, 129, 0.12) 0%, transparent 70%),
+        linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+    background-size: 100% 100%, 100% 100%, 44px 44px, 44px 44px;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.algo-bot-section .container {
+    position: relative;
+    z-index: 1;
+}
+
+.algo-header {
+    text-align: center;
+    max-width: 860px;
+    margin: 0 auto 52px;
+}
+
+.algo-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 16px;
+    border-radius: 999px;
+    background: rgba(212, 175, 55, 0.12);
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    color: #F4D03F;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+}
+
+.algo-live-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #10B981;
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
+    animation: algoPulseDot 2s infinite;
+}
+
+@keyframes algoPulseDot {
+    0% {
+        box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.75);
+    }
+    70% {
+        box-shadow: 0 0 0 8px rgba(16, 185, 129, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(16, 185, 129, 0);
+    }
+}
+
+.algo-main-headline {
+    font-size: clamp(28px, 4vw, 46px);
+    font-weight: 800;
+    line-height: 1.15;
+    color: #FFFFFF !important;
+    margin-bottom: 16px;
+    letter-spacing: -0.5px;
+}
+
+.algo-main-headline .algo-gold {
+    background: linear-gradient(135deg, #F4D03F 0%, #D4AF37 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.algo-sub-headline {
+    font-size: clamp(16px, 2vw, 21px);
+    font-weight: 500;
+    color: #CBD5E1 !important;
+    margin-bottom: 0;
+}
+
+/* Showcase Grid: Marketing Copy + Visual Terminal */
+.algo-showcase-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.08fr;
+    gap: 36px;
+    align-items: center;
+    margin-bottom: 56px;
+}
+
+.algo-marketing-panel {
+    background: rgba(15, 23, 42, 0.65);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 18px;
+    padding: 32px;
+    backdrop-filter: blur(10px);
+}
+
+.algo-marketing-panel h3 {
+    color: #F4D03F !important;
+    font-size: 20px;
+    margin-bottom: 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.algo-benefits-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin: 0;
+    padding: 0;
+}
+
+.algo-benefits-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 15.5px;
+    line-height: 1.55;
+    color: #E2E8F0;
+}
+
+.algo-check-icon {
+    width: 22px;
+    height: 22px;
+    border-radius: 6px;
+    background: rgba(16, 185, 129, 0.16);
+    border: 1px solid rgba(16, 185, 129, 0.45);
+    color: #34D399;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+/* Terminal / Dashboard Visual Preview */
+.algo-terminal-card {
+    background: linear-gradient(180deg, rgba(13, 23, 46, 0.96) 0%, rgba(7, 13, 28, 0.98) 100%);
+    border: 1.5px solid rgba(212, 175, 55, 0.35);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55), 0 0 40px rgba(212, 175, 55, 0.08);
+}
+
+.algo-terminal-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 18px;
+    background: rgba(255, 255, 255, 0.04);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.algo-terminal-dots {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.algo-terminal-dots span {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.algo-terminal-dots span:nth-child(1) { background: #EF4444; }
+.algo-terminal-dots span:nth-child(2) { background: #F59E0B; }
+.algo-terminal-dots span:nth-child(3) { background: #10B981; }
+
+.algo-terminal-title {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #CBD5E1;
+    letter-spacing: 0.4px;
+}
+
+.algo-status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: rgba(16, 185, 129, 0.14);
+    border: 1px solid rgba(16, 185, 129, 0.4);
+    color: #34D399;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.algo-terminal-body {
+    padding: 20px;
+}
+
+/* Workflow Steps inside Terminal */
+.algo-workflow-bar {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.algo-wf-step {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 10px;
+    padding: 10px 8px;
+    text-align: center;
+    transition: border-color 0.3s ease, background 0.3s ease;
+}
+
+.algo-wf-step.active {
+    border-color: rgba(212, 175, 55, 0.45);
+    background: rgba(212, 175, 55, 0.07);
+}
+
+.algo-wf-step span {
+    display: block;
+    font-size: 10px;
+    font-weight: 700;
+    color: #F4D03F;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 2px;
+}
+
+.algo-wf-step strong {
+    font-size: 11.5px;
+    color: #F1F5F9;
+    font-weight: 600;
+}
+
+/* Chart Area */
+.algo-chart-box {
+    background: rgba(4, 9, 20, 0.75);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 12px;
+    padding: 14px;
+    margin-bottom: 16px;
+}
+
+.algo-chart-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 11.5px;
+    color: #94A3B8;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.algo-chart-badge {
+    color: #F4D03F;
+    font-weight: 600;
+    font-size: 11px;
+}
+
+.algo-chart-svg {
+    width: 100%;
+    height: 120px;
+    display: block;
+}
+
+.algo-scan-line {
+    stroke-dasharray: 6 6;
+    animation: algoDashMove 18s linear infinite;
+}
+
+@keyframes algoDashMove {
+    to {
+        stroke-dashoffset: -120;
+    }
+}
+
+/* Terminal Controls & Logs */
+.algo-terminal-footer {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 12px;
+}
+
+.algo-controls-box,
+.algo-logs-box {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 10px;
+    padding: 12px;
+}
+
+.algo-box-label {
+    font-size: 10.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: #94A3B8;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.algo-btn-group {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 8px;
+}
+
+.algo-ctrl-pill {
+    flex: 1;
+    text-align: center;
+    padding: 6px 8px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    background: rgba(255, 255, 255, 0.06);
+    color: #CBD5E1;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.algo-ctrl-pill.start {
+    background: rgba(16, 185, 129, 0.18);
+    color: #34D399;
+    border-color: rgba(16, 185, 129, 0.45);
+}
+
+.algo-risk-tags {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.algo-risk-tags span {
+    font-size: 10.5px;
+    color: #E2E8F0;
+    background: rgba(212, 175, 55, 0.12);
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    padding: 3px 8px;
+    border-radius: 5px;
+}
+
+.algo-log-list {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 11px;
+    color: #CBD5E1;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.algo-log-list div {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.algo-log-ok {
+    color: #34D399;
+    font-weight: 700;
+}
+
+/* 6 Feature Cards Grid */
+.algo-features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-bottom: 52px;
+}
+
+.algo-feature-card {
+    background: rgba(15, 23, 42, 0.72);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 16px;
+    padding: 26px 24px;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    backdrop-filter: blur(8px);
+}
+
+.algo-feature-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(212, 175, 55, 0.55);
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.35), 0 0 24px rgba(212, 175, 55, 0.12);
+}
+
+.algo-feature-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, rgba(212, 175, 55, 0.18), rgba(16, 185, 129, 0.14));
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #F4D03F;
+    margin-bottom: 16px;
+}
+
+.algo-feature-card h3 {
+    color: #FFFFFF !important;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.algo-feature-card p {
+    color: #CBD5E1 !important;
+    font-size: 14.5px;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+/* Large Prominent CTA */
+.algo-cta-wrap {
+    text-align: center;
+    padding-top: 8px;
+}
+
+.btn-start-algo-lg {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    padding: 22px 48px;
+    background: linear-gradient(135deg, #F4D03F 0%, #D4AF37 50%, #E5A91A 100%);
+    color: #050d1a !important;
+    font-size: clamp(18px, 2.2vw, 22px);
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border-radius: 14px;
+    border: 2px solid rgba(255, 245, 190, 0.85);
+    text-decoration: none;
+    box-shadow: 0 10px 35px rgba(212, 175, 55, 0.45), 0 0 28px rgba(212, 175, 55, 0.28);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
+    animation: algoCtaGlow 3s ease-in-out infinite;
+    cursor: pointer;
+}
+
+@keyframes algoCtaGlow {
+    0%, 100% {
+        box-shadow: 0 10px 35px rgba(212, 175, 55, 0.45), 0 0 24px rgba(212, 175, 55, 0.25);
+    }
+    50% {
+        box-shadow: 0 14px 44px rgba(212, 175, 55, 0.65), 0 0 42px rgba(244, 208, 63, 0.45);
+    }
+}
+
+.btn-start-algo-lg:hover {
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: 0 16px 48px rgba(212, 175, 55, 0.7), 0 0 46px rgba(244, 208, 63, 0.5);
+    filter: brightness(1.05);
+    color: #050d1a !important;
+}
+
+.btn-start-algo-lg svg {
+    transition: transform 0.3s ease;
+}
+
+.btn-start-algo-lg:hover svg {
+    transform: translateX(3px) translateY(-2px);
+}
+
+.algo-disclaimer {
+    max-width: 780px;
+    margin: 24px auto 0;
+    padding: 12px 18px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    font-size: 12.5px;
+    line-height: 1.55;
+    color: #94A3B8 !important;
+    text-align: center;
+}
+
+/* Responsive Algo & Course CTA */
+@media (max-width: 1024px) {
+    .algo-showcase-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .algo-features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .algo-bot-section {
+        padding: 56px 0;
+    }
+
+    .algo-marketing-panel {
+        padding: 22px 18px;
+    }
+
+    .algo-workflow-bar {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .algo-terminal-footer {
+        grid-template-columns: 1fr;
+    }
+
+    .algo-features-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .btn-start-algo-lg {
+        width: 100%;
+        padding: 18px 24px;
+        font-size: 17px;
+    }
+}
+
+@media (max-width: 480px) {
+    .btn-course-999 {
+        padding: 12px 12px;
+    }
+
+    .btn-course-999-title {
+        font-size: 11px;
+    }
+
+    .btn-course-999-price {
+        font-size: 11.5px;
+        padding: 5px 8px;
+    }
+}

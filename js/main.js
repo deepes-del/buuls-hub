@@ -135,7 +135,7 @@ document.addEventListener('DOMContentLoaded', function () {
     }, observerOptions);
 
     // Observe all cards and sections
-    const animatedElements = document.querySelectorAll('.card, .course-card, .highlight-item, .trust-badge');
+    const animatedElements = document.querySelectorAll('.card, .course-card, .highlight-item, .trust-badge, .algo-feature-card');
     animatedElements.forEach(el => observer.observe(el));
 
     // ============================================
