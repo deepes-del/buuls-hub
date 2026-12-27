@@ -2555,3 +2555,243 @@ p {
         padding: 5px 8px;
     }
 }
+
+/* ============================================
+   ALGO BOT REGISTRATION FORM SECTION
+   ============================================ */
+.algo-registration-section {
+    position: relative;
+    padding: 72px 0 84px;
+    background: linear-gradient(180deg, #061812 0%, #091529 55%, #040914 100%);
+    color: #F8FAFC;
+    border-top: 1px solid rgba(212, 175, 55, 0.18);
+}
+
+.algo-form-wrapper {
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.algo-form-header {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.algo-form-header h2 {
+    font-size: clamp(24px, 3.4vw, 36px);
+    font-weight: 800;
+    color: #FFFFFF !important;
+    margin-bottom: 12px;
+    letter-spacing: -0.3px;
+}
+
+.algo-form-header h2 span {
+    color: #F4D03F;
+}
+
+.algo-form-header p {
+    font-size: 16px;
+    color: #CBD5E1 !important;
+    max-width: 640px;
+    margin: 0 auto;
+    line-height: 1.65;
+}
+
+.algo-form-card {
+    background: rgba(13, 23, 46, 0.9);
+    border: 1.5px solid rgba(212, 175, 55, 0.35);
+    border-radius: 20px;
+    padding: 36px 34px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5), 0 0 32px rgba(212, 175, 55, 0.08);
+    backdrop-filter: blur(12px);
+}
+
+.algo-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.algo-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.algo-form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+.algo-form-group label {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #E2E8F0;
+    letter-spacing: 0.2px;
+}
+
+.algo-form-group label .req {
+    color: #F4D03F;
+}
+
+.algo-form-group input,
+.algo-form-group textarea {
+    width: 100%;
+    padding: 13px 16px;
+    border-radius: 10px;
+    border: 1.5px solid rgba(255, 255, 255, 0.14);
+    background: rgba(4, 9, 20, 0.8);
+    color: #F8FAFC;
+    font-family: var(--font-family);
+    font-size: 15px;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+}
+
+.algo-form-group input::placeholder,
+.algo-form-group textarea::placeholder {
+    color: #64748B;
+}
+
+.algo-form-group input:focus,
+.algo-form-group textarea:focus {
+    outline: none;
+    border-color: #D4AF37;
+    background: rgba(4, 9, 20, 0.95);
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.2);
+}
+
+.algo-form-group textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.btn-algo-submit {
+    width: 100%;
+    margin-top: 22px;
+    padding: 18px 28px;
+    border: 2px solid rgba(255, 245, 190, 0.8);
+    border-radius: 12px;
+    background: linear-gradient(135deg, #F4D03F 0%, #D4AF37 55%, #B8902A 100%);
+    color: #050d1a;
+    font-family: var(--font-family);
+    font-size: 17px;
+    font-weight: 800;
+    letter-spacing: 0.9px;
+    text-transform: uppercase;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    box-shadow: 0 10px 28px rgba(212, 175, 55, 0.38);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, opacity 0.25s ease;
+}
+
+.btn-algo-submit:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 36px rgba(212, 175, 55, 0.55);
+}
+
+.btn-algo-submit:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+/* ============================================
+   FORM STATUS FEEDBACK & LOADING STATES
+   ============================================ */
+.form-status-msg {
+    margin-top: 16px;
+    padding: 13px 16px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.5;
+    display: none;
+}
+
+.form-status-msg.visible {
+    display: block;
+    animation: fadeInStatus 0.25s ease;
+}
+
+.form-status-msg.success {
+    background: rgba(16, 185, 129, 0.14);
+    border: 1px solid rgba(16, 185, 129, 0.45);
+    color: #065F46;
+}
+
+.form-status-msg.error {
+    background: rgba(239, 68, 68, 0.12);
+    border: 1px solid rgba(239, 68, 68, 0.45);
+    color: #991B1B;
+}
+
+.form-status-msg.loading {
+    background: rgba(212, 175, 55, 0.14);
+    border: 1px solid rgba(212, 175, 55, 0.45);
+    color: #78350F;
+}
+
+[data-theme="dark"] .form-status-msg.success,
+.algo-form-card .form-status-msg.success {
+    color: #6EE7B7;
+}
+
+[data-theme="dark"] .form-status-msg.error,
+.algo-form-card .form-status-msg.error {
+    color: #FCA5A5;
+}
+
+[data-theme="dark"] .form-status-msg.loading,
+.algo-form-card .form-status-msg.loading {
+    color: #FDE68A;
+}
+
+.form-status-msg a {
+    font-weight: 700;
+    text-decoration: underline;
+    margin-left: 6px;
+}
+
+.btn-spinner {
+    width: 18px;
+    height: 18px;
+    border: 2.5px solid currentColor;
+    border-right-color: transparent;
+    border-radius: 50%;
+    display: inline-block;
+    animation: btnSpin 0.75s linear infinite;
+    vertical-align: middle;
+}
+
+@keyframes btnSpin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes fadeInStatus {
+    from {
+        opacity: 0;
+        transform: translateY(4px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+    .algo-registration-section {
+        padding: 52px 0 64px;
+    }
+
+    .algo-form-card {
+        padding: 24px 18px;
+    }
+
+    .algo-form-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+}
